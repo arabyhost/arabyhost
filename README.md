@@ -14,11 +14,13 @@
 | Reseller hosting | [arabyhost.com/en/reseller-hosting](https://arabyhost.com/en/reseller-hosting/) | [استضافة الموزعين](https://arabyhost.com/reseller-hosting/) |
 | AI hosting (SSH for Claude Code and Codex) | [arabyhost.com/en/ai-hosting](https://arabyhost.com/en/ai-hosting/) | [استضافة الذكاء الاصطناعي](https://arabyhost.com/ai-hosting/) |
 | Domain reseller API | [arabyhost.com/en/domain-reseller](https://arabyhost.com/en/domain-reseller/) | [ريسيلر الدومينات](https://arabyhost.com/domain-reseller/) |
+| Buy a domain in Egyptian pounds | [guide](https://arabyhost.com/en/guides/buy-domain-egyptian-pounds/) | [شراء دومين بالجنيه المصري](https://arabyhost.com/guides/buy-domain-egyptian-pounds/) |
 | Free website tools | [arabyhost.com/en/tools](https://arabyhost.com/en/tools/) | [أدوات مجانية](https://arabyhost.com/tools/) |
 
 ## Open source
 
-- [**arabyhost-mcp**](https://github.com/arabyhost/arabyhost-mcp): connect Claude, ChatGPT, Cursor or Codex to your ArabyHost account. 62 tools for sites, files, databases, email, DNS, SSL and WordPress. Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=arabyhost) as `io.github.arabyhost/arabyhost`.
+- [**arabyhost-domains-mcp**](https://github.com/arabyhost/arabyhost-domains-mcp): a public MCP server, no key. Ask Claude or ChatGPT for a domain name and get live availability and the yearly price in Egyptian pounds, Saudi riyals or dollars. In the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=arabyhost) as `com.arabyhost/domains`.
+- [**arabyhost-mcp**](https://github.com/arabyhost/arabyhost-mcp): connect Claude, ChatGPT, Cursor or Codex to your ArabyHost account. 62 tools for sites, files, databases, email, DNS, SSL and WordPress. In the registry as `io.github.arabyhost/arabyhost`.
 
 ## Contact
 
